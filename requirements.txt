@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit
+numpy
+pandas
+scikit-learn
+xgboost
+lightgbm
+joblib
+m2cgen
+Pillow
+matplotlib
+torch
+torchvision
+torchaudio
+librosa
+soundfile
